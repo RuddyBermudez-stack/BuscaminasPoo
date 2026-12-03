@@ -25,3 +25,6 @@ Proyecto final de Programacion Orientada a Objetos desarrollado en Java (Eclipse
 - Ingresa tu nombre al iniciar.
 - Elige 1 para descubrir y escribe por ejemplo A5.
 - Elige 3 para guardar la partida y 4 para cargarla.
+  
+## Equipo y Colaboración
+- **Marco Duche:** Diseño de lógica de resolución simplificada y apoyo en la implementación de métodos clave del proyecto.
