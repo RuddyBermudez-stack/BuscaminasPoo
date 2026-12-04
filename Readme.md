@@ -28,3 +28,7 @@ Proyecto final de Programacion Orientada a Objetos desarrollado en Java (Eclipse
   
 ## Equipo y Colaboración
 - **Marco Duche:** Diseño de lógica de resolución simplificada y apoyo en la implementación de métodos clave del proyecto.
+
+## Control de versiones y colaboración
+
+Durante el desarrollo del proyecto se utilizó Git y GitHub para registrar los cambios realizados. Los commits permiten mantener un historial de modificaciones, identificar las actualizaciones y facilitar el seguimiento del trabajo del equipo.
